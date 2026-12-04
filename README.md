@@ -1,57 +1,36 @@
-![Header Image](/figures/dream_codeworld.jpg)
+<p align="center">
+  <img src="scidock-logo.png" alt="SciDock" width="360">
+</p>
 
-# Code-Note 
+# SciDock
 
+SciDock collects learning materials, reusable code, technical notes, and student research topics, with a focus on medical imaging.
 
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)](https://opensource.org/licenses/MIT)
-[![GitHub stars](https://img.shields.io/github/stars/jizhang02/CODE.svg)](https://github.com/jizhang02/CODE/stargazers)
-[![GitHub issues](https://img.shields.io/github/issues/jizhang02/CODE.svg)](https://github.com/jizhang02/CODE/issues)
+[![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](./LICENSE) [![Courses](https://img.shields.io/badge/Courses-Browse-2563EB.svg)](./courses/) [![Research Topics](https://img.shields.io/badge/Research-Topics-0E7490.svg)](./research-topics/topics.md) [![GitHub repo size](https://img.shields.io/github/repo-size/jizhang02/SciDock.svg)](https://github.com/jizhang02/SciDock)
 
-This repo collects the python code and jupyter notebooks.
+## [Courses](./courses/)
 
-## Code lists
-* [Think Python](./tutorials/think_python.ipynb)
-* [Deep Learning from Scratch](./tutorials/deep_learning_from_scratch.ipynb)
-* [Cardiac images preprocessing](/cardiac-dataset-preprocess)
-* [Medical image processing](./tutorials/med_image_process.ipynb)
-* [Image segmentation via Deep learning](/segmentation-dl/)
-* [Image segmentation via Image processing](/segmentation-mip/)
-* [DNN Marathon](./tutorials/dnn_marathon.ipynb)
-* [Utils](/utils/)
-* [Pretrained classification-segmentation models libs (Timm&Monai)](./tutorials/models_cls_seg.ipynb)
-* [Parallel computing with Pytorch in deep learning](./tutorials/parallel_computing.ipynb)
-* [Self supervised learning](./tutorials/self_supervised_learning.ipynb)
-* [Diffusion model](./tutorials/diffusion_model.ipynb)
+- Course materials from the [2019 INSA Lyon Spring School](./courses/Spring-School_Lyon_2019/) and the [2025 RISE MICCAI Summer School](./courses/Summer-School_RISE_MICCAI_2025/).
+- [Tutorial notebooks](./courses/tutorials/) on Python, deep learning, medical image processing, and diffusion models. Open them from the notebook directory to resolve local resources.
 
-## Note lists
-* [Git in VSCode](./Note/docs/Git-VSCode.md)
-* [Clean code note(中文)](./Note/docs/Clean-code-note-cn.md)
-* [Code Formatting](./Note/docs/CodeFormatting.md)
-* [Install nnUNet](./Note/docs/Install-nnUnet.md)
-* [Install C++](./Note/docs/Install-C++.md)
-* [Using CuPy instead of Numpy](./Note/docs/CuPy.md)
-* [Practice on medical image processing softwares](./Note/docs/Medical-imaging-processing-software.md)
-* [Insatall ROOT on WSL](./Note/docs/Install-ROOT-on-WSL.md)
-* [Install OpenGATE on WSL](./Note/docs/Install-OpenGATE-on-WSL.md) 
-* [Install Singularity on WSL](./Note/docs/Install-Singularity-on-WSL.md) <!--it must be no space in the file!-->
-* [Insatall CUDA 12, Tensorflow 2.12 on WSL](./Note/docs/Install-Tensorflow-on-WSL.md)
-* [Pass Arguments methods in python](./Note/docs/PassArguementsPython.md)
-* [SLURM](./Note/docs/SLURM.md)
-* [Play with VSCode](./Note/docs/Play-with-vscode.md)
-* [Cheatsheet](./Note/docs/cheatsheet.markdown)
-* [Workflow of DL](./Note/docs/DL-workflow.md)
-* [LLM Prompts](./Note/docs/llm-prompt.md)
+## [Code](./code/)
 
-## Contributing
+- [Cardiac image preprocessing](./code/cardiac-dataset-preprocess/), [deep learning segmentation](./code/segmentation-dl/), and [classical segmentation](./code/segmentation-mip/).
+- [Python utilities](./code/utils/) for image analysis, statistics, and plotting, plus [C/C++ examples](./code/c%2B%2B/).
 
-Contributions are always welcome!
+## [Notes](./notes/)
+
+- [Technical notes](./notes/docs/) on development tools, research workflows, and medical imaging software.
+- [Technical reports](./notes/Tech-Reports/) on segmentation, biomarker estimation, and related experiments.
+
+## [Research Topics](./research-topics/)
+
+Browse the [research topic graph](./research-topics/topics.md) for undergraduate and graduate project ideas and the earlier studies they build on.
 
 ## License
 
-Distributed under the MIT License. See `LICENSE` for more information.
+Unless otherwise noted, this project is licensed under the [Apache License 2.0](./LICENSE).
 
 ## Contact
 
-Jing Zhang - zhangjingnm@hotmail.com
-
-Project Link: [https://github.com/jizhang02/Code-Note](https://github.com/jizhang02/Code-Note)
+[Jing Zhang](mailto:zhangjingnm@hotmail.com)

@@ -6,6 +6,6 @@
 *.gz
 *.pkl
 *.pyc
-tutorials/data/cifar-10-batches-py/batches.meta
+courses/tutorials/data/cifar-10-batches-py/batches.meta
 batch_*
-/tutorials/data
+/courses/tutorials/data

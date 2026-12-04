@@ -8,8 +8,13 @@ Date: 2021-04-23
 '''
 
 # Required Python Package
+from pathlib import Path
+
 import numpy as np
 import matplotlib.pyplot as plt
+
+OUTPUT_DIR = Path(__file__).resolve().parent / "figures"
+OUTPUT_DIR.mkdir(exist_ok=True)
 
 def sigmoid(inputs):
     """
@@ -36,7 +41,7 @@ def line_graph(x, y, x_title, y_title):
     plt.plot(x, y)
     plt.xlabel(x_title)
     plt.ylabel(y_title)
-    plt.savefig("figures/sigmoid.png")
+    plt.savefig(OUTPUT_DIR / "sigmoid.png")
     plt.show()
 
 graph_x = range(-21, 21)
@@ -73,7 +78,7 @@ def line_graph(x, y, x_title, y_title):
     plt.plot(x, y)
     plt.xlabel(x_title)
     plt.ylabel(y_title)
-    plt.savefig("figures/softmaxcurev.png")
+    plt.savefig(OUTPUT_DIR / "softmaxcurev.png")
     plt.show()
 
 

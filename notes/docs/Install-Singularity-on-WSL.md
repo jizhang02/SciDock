@@ -78,7 +78,7 @@ pip install libname
 
 #### Step 4: Run python file in image file
 * on the cluster
-`srun singularity exec --nv /home/jzhang/image_tensorflow.sif python3 test.py`  [shell example](/docs/SLURM.md), run `sbatch test.sh`      
+`srun singularity exec --nv /home/jzhang/image_tensorflow.sif python3 test.py`  [shell example](./SLURM.md), run `sbatch test.sh`
 * on the local machine 
 `sudo singularity exec --nv /home/jzhang/image_torch.sif python3 test.py`    
 

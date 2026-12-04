@@ -30,7 +30,3 @@ Browse the [research topic graph](./research-topics/topics.md) for undergraduate
 ## License
 
 Unless otherwise noted, this project is licensed under the [Apache License 2.0](./LICENSE).
-
-## Contact
-
-[Jing Zhang](mailto:zhangjingnm@hotmail.com)

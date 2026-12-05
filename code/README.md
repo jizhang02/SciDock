@@ -2,12 +2,13 @@
 
 ## Code index
 
-- [202409] [C/C++ examples](./c%2B%2B/) — Small C helpers and a Makefile.
-- [202312] [Cardiac image preprocessing](./cardiac-dataset-preprocess/) — Cropping, slice selection, augmentation, and ACDC evaluation scripts.
-- [202312] [Deep learning segmentation](./segmentation-dl/) — U-Net, DenseNet-FCN, and V-Net implementations.
-- [202312] [Classical image segmentation](./segmentation-mip/) — Thresholding, active contours, graph-based methods, and examples with sample images.
-- [202312] [Python utilities](./utils/) — File I/O, image processing, segmentation metrics, statistics, and plotting.
-- [202408] [MNIST loader](./utils/dataset_minist.py) — Fetches and prepares MNIST for the Deep Learning from Scratch notebook.
+- [201811] [Classical image segmentation](./segmentation-mip/) — Thresholding, active contours, and graph-based methods.
+- [201904] [Deep learning segmentation](./segmentation-dl/) — U-Net, DenseNet-FCN, and V-Net implementations.
+- [202004] [Cardiac image preprocessing](./cardiac-dataset-preprocess/) — Crop, select, and augment cardiac image slices.
+- [202104] [Python utilities](./utils/) — File I/O, image processing, metrics, and plotting.
+- [202408] [MNIST loader](./utils/dataset_minist.py) — Download and prepare MNIST data.
+- [202409] [C/C++ examples](./c%2B%2B/) — Basic C helpers and a Makefile.
+
 
 ## File tree
 
